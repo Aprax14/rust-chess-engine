@@ -2,16 +2,16 @@ use crate::components::{constants, pieces::Bitboard};
 use crate::moves::magic;
 
 /*
-* 8 0 0 0 0 0 0 0 0
-* 7 0 0 0 0 0 0 0 0
-* 6 0 0 0 0 0 0 0 0
-* 5 0 0 0 0 0 0 0 0
-* 4 0 0 0 0 0 0 0 0
-* 3 0 0 0 0 0 0 0 0
-* 2 0 0 0 0 0 0 0 0
-* 1 0 0 0 0 0 0 0 0
-*   a b c d e f g h
-*/
+ * 8 0 0 0 0 0 0 0 0
+ * 7 0 0 0 0 0 0 0 0
+ * 6 0 0 0 0 0 0 0 0
+ * 5 0 0 0 0 0 0 0 0
+ * 4 0 0 0 0 0 0 0 0
+ * 3 0 0 0 0 0 0 0 0
+ * 2 0 0 0 0 0 0 0 0
+ * 1 0 0 0 0 0 0 0 0
+ *   a b c d e f g h
+ */
 
 /// Returns all the possibile white pawns attacking moves.
 /// Black pieces position need to be considered in order to return only the legal attacking moves
