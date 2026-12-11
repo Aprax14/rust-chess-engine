@@ -524,11 +524,8 @@ impl BBPosition {
 
         // Enemy king (two kings can not be adjacent)
         let enemy_king = self.get(Piece::new(enemy_color, PieceKind::King)).bits;
-        if generators::king(king_bb, Bitboard::new(0), Bitboard::new(0)).bits & enemy_king != 0 {
-            return true;
-        }
 
-        false
+        generators::king(king_bb, Bitboard::new(0), Bitboard::new(0)).bits & enemy_king != 0
     }
 
     /// Applies a move to the position in place.
