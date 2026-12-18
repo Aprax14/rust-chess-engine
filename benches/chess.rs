@@ -3,14 +3,13 @@ use corman::{
     evaluator::{static_eval::StaticEval, transposition::TranspositionTable},
     moves::{magic, move_type::Scenario},
 };
-use criterion::{Criterion, black_box, criterion_group, criterion_main};
-use std::sync::Once;
-use std::time::Duration;
+use criterion::{Criterion, criterion_group, criterion_main};
+use std::{hint::black_box, sync::Once, time::Duration};
 
 static INIT: Once = Once::new();
 
 fn init_magic() {
-    INIT.call_once(|| magic::init());
+    INIT.call_once(magic::init);
 }
 
 // A mix of positions to benchmark against.
